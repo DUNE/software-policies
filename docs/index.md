@@ -4,8 +4,8 @@ Every DUNE software policy, its status and its owner, on one page. Each policy i
 
 | Policy | Status | Version | Owner | Last change |
 |---|---|---|---|---|
-| [Units](units.md): the CLHEP system of units, two coding rules, a units firewall around LArSoft | <span class="status ratify">For ratification</span> | 2 | Brett Viren, Gavin S. Davies | 17 Nov 2026 |
-| [Dependency change control](dependency-change-control.md): how external upgrades that can change physics are accepted, validated and released | <span class="status ratify">For ratification</span> | | Tom Junk, Gavin S. Davies | Sep 2026 |
+| [Units](units.md): the CLHEP system of units, two coding rules, a units firewall around LArSoft | <span class="status adopted">Adopted</span> | 2 | Brett Viren, Gavin S. Davies | 19 Nov 2026 |
+| [Dependency change control](dependency-change-control.md): how external upgrades that can change physics are accepted, validated and released | <span class="status adopted">Adopted</span> | | Tom Junk, Gavin S. Davies | Sep 2026 |
 | [Coding conventions](coding-conventions.md): the Phlex guidelines as the baseline, with DUNE additions | <span class="status progress">In progress</span> | | | |
 | [Pull requests](pull-requests.md): what a PR must say, and what a reviewer owes the author | <span class="status progress">In progress</span> | | | |
 | [Code ownership](code-ownership.md): teams, CODEOWNERS and rulesets across the DUNE organization | <span class="status progress">In progress</span> | | | |

@@ -1,8 +1,8 @@
 # Dependency change control
 
-<span class="status ratify">For ratification</span> · Owners: Tom Junk, Gavin S. Davies
+<span class="status adopted">Adopted</span> · Owners: Tom Junk, Gavin S. Davies
 
-How DUNE accepts, validates and releases changes to external software that can change physics results. Presented to CRAB and at the September 2026 collaboration meeting. Formal adoption is still to be confirmed.
+How DUNE accepts, validates and releases changes to external software that can change physics results. Ratified by CRAB, and presented at the September 2026 collaboration meeting.
 
 !!! note "Key steps only"
     This page records the steps of the approved process. A fuller write-up will follow and will be linked here.
