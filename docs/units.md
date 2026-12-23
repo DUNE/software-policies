@@ -1,6 +1,6 @@
 # Units
 
-<span class="status ratify">For ratification</span> · Version 2 · Owners: Brett Viren, Gavin S. Davies
+<span class="status adopted">Adopted</span> · Version 2 · Owners: Brett Viren, Gavin S. Davies
 
 **Authoritative text:** *A Standard System of Units for DUNE in the Phlex Era*, version 2, [DocDB 38407](https://docs.dunescience.org/cgi-bin/sso/ShowDocument?docid=38407). The technical case and the three software packages are Brett Viren's ([20 August 2026 talk](https://indico.fnal.gov/event/75778/contributions/347641/attachments/200812/280154/hep-units.pdf)).
 
@@ -32,7 +32,7 @@ double drift     = 1.6 * units::mm / units::us;
 std::cout << baseline / units::km << " km\n";
 ```
 
-Between those two points a unit constant never appears. For a physical constant, use the one `hep-units` provides (`c_light`, `hbarc`, the particle masses); for any other value, name its source in a comment beside the unit.
+Between those two points every number is in base units. A unit constant appears only where a new literal enters or at a firewall (D5). One that multiplies a *variable* in the middle of an algorithm usually means a value arrived without being converted. For a physical constant, use the one `hep-units` provides (`c_light`, `hbarc`, the particle masses); for any other value, name its source in a comment beside the unit.
 
 ## Code review checklist
 
@@ -50,4 +50,4 @@ Compile-time checking with typed quantities (for example mp-units) is proposed a
 | Version | Date | Change |
 |---|---|---|
 | 1 | 12 Oct 2026 | Proposal for comment, presented at the CSC General Meeting. Comments to 2 Nov 2026. |
-| 2 | 17 Nov 2026 | Revised after comments, for ratification at CRAB on 19 Nov 2026. Phase 2 added; every comment answered in Appendix B. |
+| 2 | 17 Nov 2026 | Revised after comments, for ratification at CRAB on 19 Nov 2026. Phase 2 added; every comment answered in Appendix B. Ratified by CRAB on 19 Nov 2026 and marked Adopted. |
